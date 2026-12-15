@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+.env
+data/raw/*
+data/processed/*
+*.duckdb
+!data/raw/.gitkeep
+!data/processed/.gitkeep
