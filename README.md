@@ -20,7 +20,7 @@ gusts, and direction (in knots) for each location. No API key required.
 
 ## Locations
 
-Fern Ridge Lake, Doheny Beach, Bellingham Bay, and Redwood City.
+Fern Ridge Lake (OR), Doheny Beach (CA), Bellingham Bay (WA), and Redwood City (CA).
 
 ## How to run
 
