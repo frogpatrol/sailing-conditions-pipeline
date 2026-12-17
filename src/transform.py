@@ -11,11 +11,24 @@ def load_raw(path):
 def to_dataframe(forecast):
     return pd.DataFrame(forecast['hourly'])
 
+def context(path, forecast, df):
+    parts = path.stem.rsplit("_", 1)
+    location = parts[0]
+    date = parts[1]
+    latitude = forecast["latitude"]
+    longitude = forecast["longitude"]
+    df["location"] = location
+    df["date"] = date
+    df["latitude"] = latitude
+    df["longitude"] = longitude
+    return df
 
 
 if __name__ == "__main__":
-    forecast = load_raw(RAW_DIR / "fern_ridge_lake_2026-12-16.json")
+    path = RAW_DIR / "fern_ridge_lake_2026-12-16.json"
+    forecast = load_raw(path)
     df = to_dataframe(forecast)
+    context(path, forecast, df)
     print(df.head())
     print(df.dtypes)
     print(len(df))
